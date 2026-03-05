@@ -1,0 +1,381 @@
+[
+  {
+    "description": "    Login to application is the first step for any user to access the application and perform the operations based on the role assigned to them",
+    "keyword": "Feature",
+    "name": "Login to Application",
+    "line": 1,
+    "id": "login-to-application",
+    "tags": [],
+    "uri": "DynamicPricing.feature",
+    "elements": [
+      {
+        "id": "login-to-application;user-should-be-able-to-navigate-to-customization-page-and-header-of-the-page-should-be-customization",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "User should be able to Navigate to Customization page and Header of the page should be Customization",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 5291000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 10851000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "Navigate to Customization page",
+            "result": {
+              "status": "passed",
+              "duration": 4842000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "Header of the page should be Customization",
+            "result": {
+              "status": "passed",
+              "duration": 5472000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;user-should-be-able-to-drag-and-drap-between-2-cells-in-calender",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "User should be able to Drag and Drap between 2 cells in calender",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4542000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 9791000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "Select the one cell and Drag and Drap to another cell",
+            "result": {
+              "status": "failed",
+              "error_message": "AssertionError: Timed out retrying after 10000ms: Expected to find content: '72' within the selector: 'td.pricing-cell' but never did.\n    at Context.eval (cypress/e2e/step_definitions/DynamicPricing.js:40:7)\n    at Context.resolveAndRunStepDefinition (node_modules/cypress-cucumber-preprocessor/lib/resolveStepDefinition.js:193:0)\n    at Context.eval (node_modules/cypress-cucumber-preprocessor/lib/createTestFromScenario.js:27:0)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "Verify the Drag and Drap is successful by verifying Header of the page is Date Specifc Overrides",
+            "result": {
+              "status": "skipped"
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;pricing-dashboard-should-show-all-the-listing-for-the-first-time-navigation",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Pricing Dashboard should show all the Listing for the first time Navigation",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4898000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 8762000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "Navigate to Pricing Dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 2995000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "Verify all the listing numbers are showing in pricing dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 2313000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;user-should-get-validation-message-when-add-note-for-listings",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "User should get Validation message when Add note for Listings",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4326000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 7349000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 23,
+            "name": "Click on Add Note for any listing",
+            "result": {
+              "status": "passed",
+              "duration": 2889000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "User should be able to enter note and click on save button",
+            "result": {
+              "status": "passed",
+              "duration": 4286000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "User should get validation message after Adding note for listing",
+            "result": {
+              "status": "passed",
+              "duration": 3508000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;user-should-be-able-to-sync-prices-when-toggle-button-turned-off",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "User Should be able to Sync prices when Toggle button turned off",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4122000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 10293000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 28,
+            "name": "TurnOff Toggle Sync Pricess button",
+            "result": {
+              "status": "passed",
+              "duration": 2467000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 29,
+            "name": "Click on Sync Pricess button",
+            "result": {
+              "status": "passed",
+              "duration": 2430000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "User should get Alert message",
+            "result": {
+              "status": "passed",
+              "duration": 4373000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;base-field-should-not-allow-to-enter-letters",
+        "keyword": "Scenario",
+        "line": 32,
+        "name": "Base field should not allow to enter letters",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 3388000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 8485000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 33,
+            "name": "Enter letters in Base field",
+            "result": {
+              "status": "failed",
+              "error_message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `#base-price-VRMREALTY___58___vrm`, but never found it.\n    at DynamicPricing.BaseField (cypress/e2e/PageObjects/DynamicPricing.js:67:7)\n    at Context.eval (cypress/e2e/step_definitions/DynamicPricing.js:129:27)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "Verify that the button value did not change",
+            "result": {
+              "status": "skipped"
+            }
+          }
+        ]
+      },
+      {
+        "id": "login-to-application;values-should-not-be-fileter-when-user-enters-invalid-inputs-in-search-field",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "Values should not be fileter when user enters Invalid inputs in search field",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 5572000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 9231000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 37,
+            "name": "Click on search field and Enter Invalid inputs",
+            "result": {
+              "status": "passed",
+              "duration": 2258000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "Verify no data showing",
+            "result": {
+              "status": "passed",
+              "duration": 4212000000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

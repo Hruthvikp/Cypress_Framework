@@ -1,0 +1,5 @@
+{
+  "usernamefield": "#user_email",
+  "passwordfield": "#password-field",
+  "login": ".btn-red"
+}

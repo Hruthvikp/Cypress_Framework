@@ -1,0 +1,383 @@
+[
+  {
+    "description": "    Market Research",
+    "keyword": "Feature",
+    "name": "Market Research",
+    "line": 1,
+    "id": "market-research",
+    "tags": [],
+    "uri": "MarketDashboard.feature",
+    "elements": [
+      {
+        "id": "market-research;header-of-the-page-should-be-market-dashboard-when-user-navigates-to-market-dashboard-page",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Header of the page should be Market Dashboard when user Navigates to Market Dashboard page",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4232000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 8498000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "Navigate to Market Dashboard page",
+            "result": {
+              "status": "passed",
+              "duration": 3695000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "Header of the page should be Market Dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 2690000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;add-new-dashboard-button-should-be-enabled-when-user-navigates-to-market-dashboard-page",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Add New Dashboard button should be enabled when user Navigates to Market Dashboard page",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 3667000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 6566000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "Navigate to Market Dashboard page",
+            "result": {
+              "status": "passed",
+              "duration": 2603000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "Add New Dashboard button should be enabled",
+            "result": {
+              "status": "passed",
+              "duration": 2632000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;header-of-the-page-should-be-revenue-estimator-pro-when-user-navigates-to-revenue-estimator-page",
+        "keyword": "Scenario",
+        "line": 17,
+        "name": "Header of the page should be Revenue Estimator Pro when user Navigates to Revenue Estimator page",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 3992000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 8508000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "Navigate to Revenue Estimator page",
+            "result": {
+              "status": "passed",
+              "duration": 4424000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "Header of the page should be Revenue Estimator Pro",
+            "result": {
+              "status": "failed",
+              "error_message": "AssertionError: Timed out retrying after 4000ms: Expected to find element: `a[id='menu-list-:r5:-menuitem-:r12:']`, but never found it.\n    at MarketDashboard.RevenueEstimatorProButton (cypress/e2e/PageObjects/MarketDashboard.js:16:7)\n    at Context.eval (cypress/e2e/step_definitions/MarketDashboard.js:36:24)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;user-should-be-able-to-filter-and-view-dashboard",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "User should be able to filter and View Dashboard",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 4942000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 8871000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "Navigate to Market Dashboard page",
+            "result": {
+              "status": "passed",
+              "duration": 2336000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "Serach for the Dashboard in search field",
+            "result": {
+              "status": "passed",
+              "duration": 2181000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "Select searched Dashboard and View the Dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 44611000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;user-should-be-able-to-download-revenue-enstimates",
+        "keyword": "Scenario",
+        "line": 26,
+        "name": "User should be able to download Revenue Enstimates",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 6846000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 12883000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 27,
+            "name": "Navigate to Revenue Estimator page",
+            "result": {
+              "status": "passed",
+              "duration": 4645000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 28,
+            "name": "Click on Open Estimate button",
+            "result": {
+              "status": "passed",
+              "duration": 1199000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "Click on Download button and Verify the file is downloaded successfully",
+            "result": {
+              "status": "passed",
+              "duration": 15571000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;show-dashboard-button-should-not-be-enabled-for-unsubscribed-user",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "Show Dashboard button should not be enabled for Unsubscribed user",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 6638000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 11020000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 32,
+            "name": "Navigate to Market Dashboard page",
+            "result": {
+              "status": "passed",
+              "duration": 3246000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "Show Dashboard button should not be enabled for Unsubscribed user",
+            "result": {
+              "status": "passed",
+              "duration": 2966000000
+            }
+          }
+        ]
+      },
+      {
+        "id": "market-research;verify-url-should-not-included-login-text-when-user-navigates-to-market-dashboard-page",
+        "keyword": "Scenario",
+        "line": 35,
+        "name": "Verify URL should not included Login text when User Navigates to Market Dashboard page",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "Launch the Browser and Enter Application URL",
+            "result": {
+              "status": "passed",
+              "duration": 5196000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User should be able to Login when enters Valid Credentials",
+            "result": {
+              "status": "passed",
+              "duration": 13069000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 36,
+            "name": "Navigate to Market Dashboard page",
+            "result": {
+              "status": "passed",
+              "duration": 4225000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 37,
+            "name": "Verify URL should not included Login text",
+            "result": {
+              "status": "passed",
+              "duration": 2245000000
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
